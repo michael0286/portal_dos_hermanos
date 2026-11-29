@@ -1,0 +1,39 @@
+import ChineroPage from './Catalogo/Chinero.js';
+import GabinetesPage from './Catalogo/Gabinetes.js';
+import ClosetsPage from './Catalogo/Closets.js';
+import VanityPage from './Catalogo/Vanity.js';
+import TocadoresPage from './Catalogo/Tocadores.js';
+import ComodasPage from './Catalogo/Comodas.js';
+import GaveterosPage from './Catalogo/Gaveteros.js';
+import CabecerasPage from './Catalogo/Cabeceras_Mesitas.js';
+import CamasPage from './Catalogo/Camas.js';
+import CentrosPage from './Catalogo/Centros_Entretenimiento.js';
+import ComedoresPage from './Catalogo/Comedores.js';
+import SalasPage from './Catalogo/Salas.js';
+import MetalesPage from './Catalogo/Metales.js';
+import VariosPage from './Catalogo/Varios.js';
+
+const catalogoPage = {
+    title: "Catálogo de Precios 2026 | C2H Comercial Los 2 Hermanos",
+    heading: "Catálogo de Precios 2026",
+    subtitle: 'Venta de artículos para el hogar — "Dios con Nosotros"',
+
+    categories: [
+        ChineroPage,
+        GabinetesPage,
+        ClosetsPage,
+        VanityPage,
+        TocadoresPage,
+        ComodasPage,
+        GaveterosPage,
+        CabecerasPage,
+        CamasPage,
+        CentrosPage,
+        ComedoresPage,
+        SalasPage,
+        MetalesPage,
+        VariosPage
+    ]
+};
+
+export default catalogoPage;

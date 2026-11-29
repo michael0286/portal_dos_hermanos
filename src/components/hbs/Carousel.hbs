@@ -1,0 +1,22 @@
+<section class="carusel" aria-label="Carrusel de categorías">
+    <div class="carusel-trail">
+        {{#each categories}}
+        <section class="hero-panel">
+            <div class="hero-background">
+                <picture>
+                    <img src="{{image}}" alt="{{alt}}">
+                </picture>
+            </div>
+
+            <div class="hero-call-to-action">
+                <h2>{{title}}</h2>
+                <a href="#{{id}}" class="btn-cta">
+                    Ver productos
+                </a>
+            </div>
+        </section>
+
+        {{/each}}
+    </div>
+
+</section>
