@@ -1,0 +1,127 @@
+.header {
+    background-color: @bg-dark;
+    color: @white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 1rem 2rem;
+}
+.navbar {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 1.5rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    img {
+        height: 82px;
+        width: auto;
+        display: block;
+    }
+}
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+.sub-nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 2rem;
+    flex-wrap: wrap;
+    list-style: none;
+    width: 100%;
+    padding-top: 0;
+    margin-top: -2rem;
+}
+.nav-links a,
+.sub-nav a {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: @white;
+    position: relative;
+    text-decoration: none;
+    padding-bottom: 0.2rem;
+    transition: color 0.25s ease;
+    &::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 0;
+        height: 1px;
+        background-color: @accent-red;
+        transition: width 0.25s ease;
+    }
+    &:hover {
+        color: @accent-blue;
+    }
+    &:hover::after {
+        width: 100%;
+    }
+}
+@media (min-width: 720px) {
+    .navbar {
+        flex-direction: row;
+        .logo {
+            margin-bottom: 0;
+        }
+    }
+}
+.hmb-button {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    div {
+        width: 25px;
+        height: 3px;
+        background-color: @white;
+    }
+}
+@media (max-width: 768px) {
+    .navbar {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        &.hidden {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 15px;
+        }
+    }
+    .nav-links,
+    .sub-nav {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        margin-top: 0;
+        gap: 1rem;
+    }
+    .hmb-button {
+        display: flex;
+    }
+}
+@media (min-width: 720px) and (max-width: 1180px) {
+    .navbar {
+        justify-content: center;
+    }
+    .nav-links {
+        justify-content: center;
+    }
+    .sub-nav {
+        justify-content: center;
+        margin-top: 1rem;
+    }
+}

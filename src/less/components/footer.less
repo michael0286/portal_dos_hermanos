@@ -1,0 +1,33 @@
+.footer {
+    background-color: @text-grey;
+    color: var(--espresso);
+    padding: 3rem 2rem;
+    text-align: center;
+    p {
+        font-size: 0.9rem;
+        color: @bg-dark;
+    }
+    .direccion-sucursal {
+        margin-top: 0.4rem;
+        font-size: 0.85rem;
+        color: @bg-dark;
+    }
+}
+.redes {
+    color: @accent-red;
+    margin-top: 1.2rem;
+    display: flex;
+    justify-content: center;
+    gap: 1.8rem;
+    a {
+        text-decoration: none;
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: var(--laton-claro);
+        border-bottom: 1px solid transparent;
+        transition: border-color 0.25s ease;
+        &:hover {
+            border-color: var(--laton-claro);
+        }
+    }
+}
