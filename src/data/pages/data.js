@@ -1,11 +1,19 @@
 const data = {
-    //Esto es solo un ejemplo para que vite.config.js funcione
-    example: [
+    titulo: "Comercial Los 2 Hermanos",
+
+    navegacion: [
         {
-            title: "Casa de Sir Charles, Reino Unido",
-            description: "Construida en 1821 y renovada por completo, esta propiedad conserva el encanto de su arquitectura original con interiores modernos y espacios pensados para disfrutar de la tranquilidad del campo."
-        },
-    ]
+            url: "#pie",
+            texto: "Ir al pie de página"
+        }
+    ],
+
+    sub_navegacion: [],
+
+    footer_derechos: "Comercial Los 2 Hermanos",
+    footer_direccion: "",
+
+    redes: []
 };
 
 export default data;
