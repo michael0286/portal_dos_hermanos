@@ -1,0 +1,29 @@
+<header id="inicio" class="header">
+    <section class="hmb-button">
+        <div></div>
+        <div></div>
+        <div></div>
+    </section>
+
+    <nav class="navbar">
+        <div class="logo">
+            <a href="#inicio">{{titulo}}</a>
+        </div>
+
+        <ul class="nav-links">
+            {{#each navegacion}}
+                <li>
+                    <a href="{{url}}">{{texto}}</a>
+                </li>
+            {{/each}}
+        </ul>
+
+        <ul class="sub-nav">
+            {{#each sub_navegacion}}
+                <li>
+                    <a href="{{url}}">{{texto}}</a>
+                </li>
+            {{/each}}
+        </ul>
+    </nav>
+</header>
