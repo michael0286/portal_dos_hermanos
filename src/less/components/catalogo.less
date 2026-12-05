@@ -134,6 +134,24 @@
                 width: 60px;
             }
         }
+
+        .category-btn {
+            display: inline-block;
+            margin-top: 1.2rem;
+            padding: 0.7rem 1.4rem;
+            background-color: @accent-red;
+            color: @white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            border-radius: 8px;
+            transition: background-color 0.3s ease;
+
+            &:hover {
+                background-color: darken(@accent-red, 10%);
+                color: @white;
+            }
+        }
     }
 
     .product-grid {
@@ -232,17 +250,25 @@
         }
 
         .category-hero {
-            height: 180px;
+            height: auto;
+            min-height: 180px;
             padding: 1rem;
 
             img {
                 width: 45%;
+                height: 150px;
             }
         }
 
         .category-overlay {
             h2 {
                 font-size: 1.3rem;
+            }
+
+            .category-btn {
+                font-size: 0.75rem;
+                padding: 0.5rem 0.8rem;
+                margin-top: 0.8rem;
             }
         }
 
@@ -257,7 +283,6 @@
                 padding: 5px;
             }
         }
-
     }
 
     @media (max-width: 380px) {
