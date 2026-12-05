@@ -2,7 +2,7 @@ const CabecerasPage = {
     "id": "cabeceras",
     "title": "Cabeceras con Mesitas",
     "image": "/img/cabecera-kingsize.jpg",
-    "alt": "Cabeceras con Mesitas",
+    "alt": "Cabecera King Size con mesitas de noche",
     "alternate": false,
     "products": [
         {

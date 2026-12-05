@@ -2,7 +2,7 @@ const CamasPage = {
     "id": "camas",
     "title": "Camas",
     "image": "/img/litera-mixta-lujo.jpg",
-    "alt": "Camas",
+    "alt": "Litera mixta de lujo",
     "alternate": true,
     "products": [
         {

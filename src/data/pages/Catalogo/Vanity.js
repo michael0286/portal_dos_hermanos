@@ -2,7 +2,7 @@ const VanityPage = {
     "id": "vanity",
     "title": "Vanity",
     "image": "/img/vanity-mega.jpg",
-    "alt": "Vanity",
+    "alt": "Tocador modelo Vanity Mega",
     "alternate": true,
     "products": [
         {

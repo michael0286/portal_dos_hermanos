@@ -2,7 +2,7 @@ const ChineroPage = {
     "id": "chineros",
     "title": "Chineros",
     "image": "/img/chinero-triple-hero.jpg",
-    "alt": "Chineros",
+    "alt": "Chinero triple con puertas de vidrio y gavetas",
     "alternate": false,
     "products": [
         {

@@ -2,7 +2,7 @@ const ClosetsPage = {
     "id": "closets",
     "title": "Closets",
     "image": "/img/closet-romano.jpg",
-    "alt": "Closets",
+    "alt": "Closet modelo Romano",
     "alternate": false,
     "products": [
         {

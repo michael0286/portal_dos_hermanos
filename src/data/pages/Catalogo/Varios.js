@@ -2,7 +2,7 @@ const VariosPage = {
     "id": "varios",
     "title": "Varios",
     "image": "/img/mesa-pata-leon.jpg",
-    "alt": "Varios",
+    "alt": "Mesa pata de león con espejo",
     "alternate": true,
     "products": [
         {

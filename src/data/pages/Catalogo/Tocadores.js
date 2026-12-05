@@ -2,7 +2,7 @@ const TocadoresPage = {
     "id": "tocadores",
     "title": "Tocadores",
     "image": "/img/mueble-manicura-silla.jpg",
-    "alt": "Tocadores",
+    "alt": "Mueble de manicura con sillas",
     "alternate": false,
     "products": [
         {

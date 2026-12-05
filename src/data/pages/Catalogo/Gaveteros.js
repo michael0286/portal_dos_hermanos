@@ -2,7 +2,7 @@ const GaveterosPage = {
     "id": "gaveteros",
     "title": "Gaveteros",
     "image": "/img/gavetero-doble.jpg",
-    "alt": "Gaveteros",
+    "alt": "Gavetero doble para almacenamiento",
     "alternate": false,
     "products": [
         {

@@ -2,7 +2,7 @@ const ComodasPage = {
     "id": "comodas",
     "title": "Comodas",
     "image": "/img/comoda-9gavetas-con-espejo.jpg",
-    "alt": "Comodas",
+    "alt": "Cómoda de nueve gavetas con espejo",
     "alternate": true,
     "products": [
         {

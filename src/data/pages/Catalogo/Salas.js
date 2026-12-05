@@ -2,7 +2,7 @@ const SalasPage = {
     "id": "salas",
     "title": "Juegos de Sala",
     "image": "/img/sala-lujo.jpg",
-    "alt": "Juegos de Sala",
+    "alt": "Juego de sala de lujo",
     "alternate": false,
     "products": [
         {

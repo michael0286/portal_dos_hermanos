@@ -2,7 +2,7 @@ const ComedoresPage = {
     "id": "comedores",
     "title": "Juegos de Comedor",
     "image": "/img/comedor-luisxv-lujo-6sillas.jpg",
-    "alt": "Juegos de Comedor",
+    "alt": "Juego de comedor Luis XV de lujo con seis sillas",
     "alternate": false,
     "products": [
         {

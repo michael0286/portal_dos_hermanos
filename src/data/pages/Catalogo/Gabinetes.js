@@ -2,7 +2,7 @@ const GabinetesPage = {
     "id": "gabinetes",
     "title": "Gabinete / Alacena",
     "image": "/img/gabinete.jpg",
-    "alt": "Gabinete / Alacena",
+    "alt": "Gabinete para almacenamiento de cocina",
     "alternate": true,
     "products": [
         {

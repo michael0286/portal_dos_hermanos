@@ -2,7 +2,7 @@ const CentrosEntretenimientoPage = {
     "id": "entretenimiento",
     "title": "Centros de Entretenimiento",
     "image": "/img/centro-moderno.jpg",
-    "alt": "Centros de Entretenimiento",
+    "alt": "Centro de entretenimiento moderno para televisor",
     "alternate": true,
     "products": [
         {

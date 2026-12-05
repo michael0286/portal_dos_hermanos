@@ -2,7 +2,7 @@ const MetalesPage = {
     "id": "metales",
     "title": "Metales",
     "image": "/img/trastero-metal.jpg",
-    "alt": "Metales",
+    "alt": "Trastero de metal para el hogar",
     "alternate": true,
     "products": [
         {

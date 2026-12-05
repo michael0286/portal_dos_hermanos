@@ -1,19 +1,16 @@
 import dataPage from './pages/data.js';
-import catalogoPage from './pages/Catalogo.js';
-import acercaNosotrosPage from './pages/Acerca_Nosotros.js';
-
+import catalogoPage from './pages/catalogo.js';
+import acercaNosotrosPage from './pages/acerca_nosotros.js';
 
 const getPageContext = (pagePath) => {
-    console.log("Page Path to Provide:", pagePath);
-
     let pageData = {};
 
     switch (pagePath) {
-        case '/Catalogo.html':
+        case '/catalogo.html':
             pageData = catalogoPage;
             break;
 
-        case '/Acerca_Nosotros.html':
+        case '/acerca_nosotros.html':
             pageData = acercaNosotrosPage;
             break;
 
@@ -22,12 +19,10 @@ const getPageContext = (pagePath) => {
             break;
     }
 
-    console.log(
-        "Data to Inject:",
-        JSON.stringify(pageData, null, 2)
-    );
-
-    return pageData;
+    return {
+        ...dataPage,
+        ...pageData
+    };
 };
 
 export default getPageContext;

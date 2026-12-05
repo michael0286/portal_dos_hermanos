@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,11 +8,19 @@
 
     <title>{{title}}</title>
 
-    <link rel="stylesheet" href="./src/data/Less/Acerca_Nosotros/Acerca_Nosotros.less">
+    <link rel="stylesheet" href="./src/less/style.less">
 </head>
+
 <body>
 
-    {{> hbs/Acerca_Nosotros}}
+    {{> Header}}
+
+    {{> Acerca_Nosotros}}
+
+    {{> Footer}}
+
+    <script src="./js/main.js"></script>
 
 </body>
+
 </html>
