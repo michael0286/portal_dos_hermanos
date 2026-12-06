@@ -3,7 +3,7 @@
 
     <form class="form_A grid" action="Contactenos.html" method="GET" novalidate>
         <div class="row">
-            {{> Contacto2
+            {{> ContactoInput
             class="col-12 col-m-6"
             for_name="txtNombre"
             nombre_completo="Nombre Completo"
@@ -13,7 +13,7 @@
             placeholder="Escribe tu nombre completo"
             }}
 
-            {{> Contacto2
+            {{> ContactoInput
             class="col-12 col-m-6"
             for_name="txtCorreo"
             nombre_completo="Correo Electrónico"
@@ -25,7 +25,7 @@
         </div>
 
         <div class="row">
-            {{> Contacto2
+            {{> ContactoInput
             class="col-12 col-m-6"
             for_name="txtNumero"
             nombre_completo="Número de Teléfono"
@@ -35,7 +35,7 @@
             placeholder="Escribe tu número de teléfono"
             }}
 
-            {{> Contacto2
+            {{> ContactoInput
             class="col-12 col-m-6"
             for_name="txtCiudad"
             nombre_completo="Ciudad"
@@ -47,7 +47,7 @@
         </div>
 
         <div class="row">
-                {{> Contacto2
+                {{> ContactoInput
                 class="col-12"
                 for_name="txtDireccion"
                 nombre_completo="Dirección Actual"
@@ -81,7 +81,7 @@
                     <option value="yo">Yoro</option>
                 </select>
             </div>
-                {{> Contacto2
+                {{> ContactoInput
                 class="col-12 col-m-6"
                 for_name="txtCodigo"
                 nombre_completo="Código Postal"
