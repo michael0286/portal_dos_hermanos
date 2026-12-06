@@ -1,0 +1,119 @@
+.content {
+    section {
+        width: 100%;
+        max-width: 900px;
+        padding: 2rem 1.5rem;
+        background-color: @contact-section-background-color;
+        border: 1px solid @contact-border-dark-blue;
+        border-top: 4px solid @contact-border-red;
+        border-radius: 8px;
+        margin: 2.5rem auto;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+
+        .titulo-formulario {
+            color: #E5E5E5;
+        }
+
+        form {
+            padding: 0.5rem 0;
+            
+            input, select, textarea {
+                font-size: 1rem;
+                padding: 0.75rem 0.8rem;
+                width: 100%;
+                background-color: @contact-input-background-color;
+                color: @contact-input-color;
+                font-family: inherit;
+                border: 1px solid @contact-border-dark-blue;
+            }
+
+            textarea {
+                resize: vertical;
+                min-height: 110px;
+            }
+
+            label {
+                display: block;
+                font-size: 0.95rem;
+                font-weight: bold;
+                margin-top: 0.85rem;
+                margin-bottom: 0.35rem;
+                color: @contact-input-color;
+            }
+
+            fieldset {
+                margin-top: 1rem;
+                padding: 0.85rem 1rem;
+                border: 1px solid @contact-border-dark-blue;
+                border-radius: 7px;
+                background-color: @contact-input-background-color;
+            }
+
+            fieldset legend {
+                font-weight: bold;
+                color: @contact-border-red;
+                padding: 0 0.4rem;
+            }
+
+            fieldset label {
+                display: inline;
+                font-weight: normal;
+                margin: 0;
+                cursor: pointer;
+            }
+
+            fieldset input[type="radio"] {
+                width: auto;
+                accent-color: @contact-border-red;
+            }
+
+            .form_A input:focus,
+            .form_A select:focus,
+            .form_A textarea:focus {
+                outline: none;
+                border-color: @contact-border-red;
+                box-shadow: 0 0 5px rgba(184, 12, 9, 0.5);
+            }
+
+            .cta_content {
+                display: flex;
+                gap: 1rem;
+                justify-content: center;
+                margin-top: 1.5rem;
+                padding: 0 0.5rem;
+                
+                button {
+                    display: inline-block;
+                    font-size: 1rem;
+                    font-weight: bold;
+                    padding: 0.85rem 1.75rem;
+                    border-radius: 6px;
+                    border: none;
+                    cursor: pointer;
+                    transition: background-color 0.3s ease, transform 0.2s ease;
+
+                    &.primary {
+                        background-color: @contact-border-red;
+                        color: #FFFFFF;
+                    }
+
+                    &.primary:hover {
+                        background-color: #d6110e;
+                        transform: translateY(-2px);
+                    }
+                    
+                }
+
+            }
+
+        }
+
+    }
+
+} 
+
+@media (min-width: 720px) {
+    .cta_content {
+        justify-content: flex-end;
+    }
+}
