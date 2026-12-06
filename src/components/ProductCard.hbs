@@ -1,5 +1,4 @@
 {{#if catalogProduct}}
-
     <article class="product-card">
 
         {{#if badge}}
@@ -9,22 +8,18 @@
         <img src="{{image}}" alt="{{alt}}" loading="lazy">
         <div class="product-info">
             <h3>{{title}}</h3>
-            <p class="product-description">
-                {{#each description}}
-                    {{this}}<br>
-                {{/each}}
 
-                {{#if note}}
-                    <em>{{note}}</em>
-                {{/if}}
-            </p>
             <span class="product-price">{{price}}</span>
+            <a class="product-detail-btn" href="./productos.html?id={{title}}">Ver detalle</a>
+
         </div>
     </article>
 
 {{else}}
+
     <article class="product-small card">
         <img src="{{producto_imagen}}" alt="{{producto_alt}}">
+
         <div class="card-body">
             <h3>{{producto_nombre}}</h3>
             <p class="desc">{{producto_descripcion}}</p>
@@ -32,4 +27,5 @@
             <button class="btn-cta">Agregar al Carrito</button>
         </div>
     </article>
+
 {{/if}}

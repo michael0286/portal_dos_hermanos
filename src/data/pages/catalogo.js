@@ -17,8 +17,8 @@ const catalogoPage = {
     title: "Catálogo de Precios 2026 | C2H Comercial Los 2 Hermanos",
     description: "Explora nuestro catálogo de muebles y artículos para el hogar, con precios de contado y opciones de financiamiento.",
     heading: "Catálogo de Precios 2026",
-    subtitle: 'Venta de artículos para el hogar — "Dios con Nosotros"',
-
+    subtitle: "Encuentra los muebles ideales para tu hogar. Explora nuestra variedad de productos y descubre nuestros planes de financiamiento.",
+    
     categories: [
         ChineroPage,
         GabinetesPage,
