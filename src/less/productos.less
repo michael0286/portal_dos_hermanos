@@ -1,0 +1,222 @@
+@fondo: #0B1320;
+@fondo-card: #101a2c;
+@fondo-imagen: #1C3556;
+@fondo-detalle: #17253A;
+@rojo: #B80C09;
+@rojo-hover: #D01612;
+@azul: #1C77C3;
+@texto: #E5E5E5;
+@texto-suave: #AAB4C3;
+@texto-financiamiento: #C8D1DF;
+@gris: #7D8597;
+@blanco: #FFFFFF;
+@borde: rgba(229, 229, 229, 0.13);
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  color: @texto;
+  background-color: @fondo;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.5;
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+.contenedor-producto {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 40px 0 70px;
+
+  .volver {
+    display: inline-block;
+    margin-bottom: 22px;
+    color: @texto;
+    font-size: 14px;
+
+    &:hover {
+      color: @azul;
+    }
+  }
+
+  .producto {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    overflow: hidden;
+    background-color: @fondo-card;
+    border: 1px solid @borde;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+
+    .producto-imagen {
+      display: flex;
+      min-height: 420px;
+      align-items: center;
+      justify-content: center;
+      padding: 30px;
+      background-color: @fondo-imagen;
+
+      img {
+        display: block;
+        width: 100%;
+        max-height: 460px;
+        object-fit: contain;
+        border-radius: 6px;
+      }
+    }
+
+    .producto-contenido {
+      padding: 36px;
+
+      .categoria {
+        margin-bottom: 8px;
+        color: @azul;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin-bottom: 14px;
+        color: @blanco;
+        font-size: clamp(28px, 4vw, 38px);
+        line-height: 1.2;
+      }
+
+      .descripcion {
+        margin-bottom: 22px;
+        color: @texto-suave;
+      }
+
+      .precio {
+        margin-bottom: 24px;
+        color: @blanco;
+        font-size: 23px;
+        font-weight: 700;
+      }
+
+      h2 {
+        margin-bottom: 12px;
+        color: @blanco;
+        font-size: 19px;
+      }
+
+      .financiamiento {
+        padding-left: 20px;
+        color: @texto-financiamiento;
+
+        li {
+          margin-bottom: 9px;
+        }
+      }
+
+      .boton-contacto {
+        display: inline-block;
+        margin-top: 18px;
+        padding: 11px 18px;
+        color: @blanco;
+        background-color: @rojo;
+        border-radius: 5px;
+        font-size: 14px;
+        font-weight: 700;
+        transition: background-color 0.2s ease;
+
+        &:hover {
+          background-color: @rojo-hover;
+        }
+      }
+    }
+  }
+
+  .detalles {
+    margin-top: 22px;
+    padding: 28px;
+    background-color: @fondo-card;
+    border: 1px solid @borde;
+    border-radius: 12px;
+
+    h2 {
+      margin-bottom: 12px;
+      color: @blanco;
+      font-size: 19px;
+    }
+
+    .lista-detalles {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+
+      .detalle {
+        padding: 16px;
+        background-color: @fondo-detalle;
+        border-radius: 7px;
+
+        h3 {
+          margin-bottom: 5px;
+          color: @azul;
+          font-size: 14px;
+        }
+
+        p {
+          color: @texto;
+          font-size: 14px;
+        }
+      }
+    }
+
+    .nota {
+      margin-top: 16px;
+      color: @gris;
+      font-size: 12px;
+    }
+  }
+
+  @media (max-width: 760px) {
+    .producto {
+      grid-template-columns: 1fr;
+
+      .producto-imagen {
+        min-height: 300px;
+      }
+
+      .producto-contenido {
+        padding: 26px;
+      }
+    }
+
+    .detalles {
+      .lista-detalles {
+        grid-template-columns: 1fr;
+      }
+    }
+  }
+
+  @media (max-width: 480px) {
+    width: min(100% - 28px, 420px);
+    padding-top: 24px;
+
+    .producto {
+      .producto-imagen {
+        min-height: 250px;
+        padding: 18px;
+      }
+
+      .producto-contenido {
+        padding: 20px;
+      }
+    }
+
+    .detalles {
+      padding: 20px;
+    }
+  }
+}
