@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos</title>
+
+    <link rel="stylesheet" href="./src/less/productos.less">
+</head>
+
+<body>
+    <main>
+        {{#each productos}}
+            {{> ProductoDetalle}}
+        {{/each}}
+
+        <section id="product-not-found" hidden>
+            <h2>Producto no encontrado</h2>
+            <a href="./catalogo.html">Volver al catálogo</a>
+        </section>
+    </main>
+
+  <script type="module" src="./src/js/product-detail.js"></script>
+</body>
+
+</html>
