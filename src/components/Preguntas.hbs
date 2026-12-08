@@ -1,0 +1,22 @@
+<section class="hero">
+    <h2>{{hero.titulo}}</h2>
+    <p>{{hero.descripcion}}</p>
+</section>
+
+<section class="faq">
+    <h2>{{faq.titulo}}</h2>
+    <section class="cards">
+        {{#each faq.cards}}
+            <article class="card">
+                <h3>{{this.pregunta}}</h3>
+                <p>{{this.respuesta}}</p>
+            </article>
+        {{/each}}
+    </section>
+</section>
+
+<section class="contacto">
+    <h2>{{contacto.titulo}}</h2>
+    <p>{{contacto.descripcion}}</p>
+    <a href="{{contacto.url}}">{{contacto.textoEnlace}}</a>
+</section>

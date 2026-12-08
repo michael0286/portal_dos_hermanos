@@ -1,0 +1,59 @@
+<section id="sucursal" class="seccion">
+    <h2>{{sucursal.titulo}}</h2>
+    <div class="tarjetas">
+        {{#each sucursal.tarjetas}}
+            <article class="tarjeta">
+                <img src="{{this.imagen}}" alt="{{this.alt}}">
+                <h3>{{this.titulo}}</h3>
+                <p>{{this.descripcion}}</p>
+            </article>
+        {{/each}}
+    </div>
+</section>
+
+<section id="ubicacion" class="seccion seccion-alterna">
+    <h2>{{ubicacion.titulo}}</h2>
+    <div class="tarjetas">
+        {{#each ubicacion.tarjetas}}
+            <article class="tarjeta">
+                <h3>{{this.titulo}}</h3>
+                <p>
+                    {{#each this.lineas}}
+                        {{#unless @first}}<br>{{/unless}}
+                        {{this}}
+                    {{/each}}
+                </p>
+            </article>
+        {{/each}}
+    </div>
+    <div class="mapa">
+        <iframe
+            src="{{ubicacion.mapa.src}}"
+            width="100%"
+            height="350"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="{{ubicacion.mapa.title}}">
+        </iframe>
+    </div>
+</section>
+
+<section id="contacto" class="seccion">
+    <h2>{{contacto.titulo}}</h2>
+    <div class="tarjetas">
+        {{#each contacto.tarjetas}}
+            <article class="tarjeta">
+                <h3>{{this.titulo}}</h3>
+                <p>
+                    {{#if this.externo}}
+                        <a href="{{this.href}}" target="_blank" rel="noopener">{{this.texto}}</a>
+                    {{else}}
+                        <a href="{{this.href}}">{{this.texto}}</a>
+                    {{/if}}
+                </p>
+            </article>
+        {{/each}}
+    </div>
+</section>

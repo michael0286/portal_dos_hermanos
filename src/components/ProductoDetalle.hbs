@@ -1,0 +1,61 @@
+<article class="contenedor-producto" data-product-id="{{id}}" hidden>
+
+  <a class="volver" href="catalogo.html">
+    ← Volver al catálogo
+  </a>
+
+  <section class="producto">
+    <div class="producto-imagen">
+      <img src="{{imagen}}" alt="{{alt}}">
+    </div>
+
+    <div class="producto-contenido">
+      <p class="categoria">{{categoria}}</p>
+      <h1>{{nombre}}</h1>
+      <p class="descripcion">{{descripcion}}</p>
+
+      <p class="precio">Contado: {{precioContado}}</p>
+
+      <h2>Opciones de financiamiento</h2>
+
+      <ul class="financiamiento">
+        {{#each financiamiento}}
+        <li>{{this}}</li>
+        {{/each}}
+      </ul>
+
+      <a class="boton-contacto" href="cotizacion.html?producto={{id}}">
+        Solicitar cotización
+      </a>
+    </div>
+  </section>
+
+  <section class="detalles">
+    <h2>Detalles del producto</h2>
+
+    <div class="lista-detalles">
+      <div class="detalle">
+        <h3>Medidas</h3>
+        <p>{{medidas}}</p>
+      </div>
+
+      <div class="detalle">
+        <h3>Material</h3>
+        <p>{{material}}</p>
+      </div>
+
+      <div class="detalle">
+        <h3>Colores disponibles</h3>
+
+        <ul>
+          {{#each colores}}
+          <li>{{this}}</li>
+          {{/each}}
+        </ul>
+      </div>
+    </div>
+
+    <p class="nota">{{nota}}</p>
+  </section>
+
+</article>

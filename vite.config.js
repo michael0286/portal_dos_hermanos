@@ -40,6 +40,18 @@ export default defineConfig(
                 partialDirectory: "src/components",
                 context: getPageContext,
             })
-        ]
+        ],
+
+        server: {
+        watch: {
+            usePolling: true,
+            interval: 300,
+            ignored: [
+                '**/node_modules/**',
+                '**/dist/**'
+            ]
+        }
+    }
+
     }
 );
