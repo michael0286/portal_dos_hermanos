@@ -1,0 +1,43 @@
+<main class="catalog">
+    <section class="catalog-header">
+        <span class="catalog-brand">{{titulo}}</span>
+
+        <h1>{{heading}}</h1>
+
+        <p>{{subtitle}}</p>
+
+        <div class="catalog-stats">
+            <span>{{categories.length}} categorías</span>
+            <span>{{productCount}} productos</span>
+            <span>Planes de financiamiento</span>
+        </div>
+    </section>
+
+    <nav class="category-nav" aria-label="Categorías del catálogo">
+        {{#each categories}}
+        <a href="#{{id}}">{{title}}</a>
+        {{/each}}
+    </nav>
+
+    {{#each categories}}
+
+    <section id="{{id}}" class="category-section {{#if alternate}}alternate{{/if}}">
+
+        <div class="category-hero">
+            <img src="{{image}}" alt="{{alt}}" loading="lazy">
+
+            <div class="category-overlay">
+                <h2>{{title}}</h2>
+            </div>
+        </div>
+
+        <div class="product-grid">
+            {{#each products}}
+            {{> ProductCard catalogProduct=true}}
+            {{/each}}
+        </div>
+    </section>
+
+    {{/each}}
+
+</main>

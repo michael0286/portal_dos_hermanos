@@ -1,0 +1,59 @@
+<main class="about">
+    <section class="about-hero">
+        <img src="{{hero.image}}" alt="{{hero.alt}}">
+        <div class="about-hero-content">
+            <h1>{{hero.title}}</h1>
+            <p>{{hero.description}}</p>
+        </div>
+    </section>
+
+    <section class="history-section">
+        <h2 class="section-title">{{history.title}}</h2>
+        <div class="history-content">
+            <img src="{{history.image}}" alt="{{history.alt}}" loading="lazy">
+            <div class="history-text">
+                {{#each history.paragraphs}}
+                <p>{{this}}</p>
+                {{/each}}
+            </div>
+        </div>
+    </section>
+
+    <section class="mission-vision-section">
+        <div class="mission-vision-grid">
+            {{#each missionVision}}
+            <article class="mission-vision-card">
+                <h2>{{title}}</h2>
+                <p>{{description}}</p>
+            </article>
+            {{/each}}
+        </div>
+
+    </section>
+
+    <section class="objectives-section">
+        <h2 class="section-title">{{objectives.title}}</h2>
+        <ul class="objectives-list">
+            {{#each objectives.items}}
+            <li>{{this}}</li>
+            {{/each}}
+        </ul>
+    </section>
+
+    <section class="quality-section">
+        <h2 class="section-title">{{qualityPolicy.title}}</h2>
+        <p>{{qualityPolicy.description}}</p>
+    </section>
+
+    <section class="values-section">
+        <h2 class="section-title">{{values.title}}</h2>
+        <div class="values-grid">
+            {{#each values.items}}
+            <article class="value-card">
+                <h3>{{title}}</h3>
+                <p>{{description}}</p>
+            </article>
+            {{/each}}
+        </div>
+    </section>
+</main>
