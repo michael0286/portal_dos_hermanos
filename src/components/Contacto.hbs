@@ -1,0 +1,120 @@
+<section>
+    <h2 class="titulo-formulario" style="text-align: center; margin-top: 0;">Contáctenos</h2>
+
+    <form class="form_A grid" action="Contactenos.html" method="GET" novalidate>
+        <div class="row">
+            {{> ContactoInput
+            class="col-12 col-m-6"
+            for_name="txtNombre"
+            nombre_completo="Nombre Completo"
+            name="txtNombre"
+            type="text"
+            id="txtNombre"
+            placeholder="Escribe tu nombre completo"
+            }}
+
+            {{> ContactoInput
+            class="col-12 col-m-6"
+            for_name="txtCorreo"
+            nombre_completo="Correo Electrónico"
+            name="txtCorreo"
+            type="email"
+            id="txtCorreo"
+            placeholder="Escribe tu correo electrónico"
+            }}
+        </div>
+
+        <div class="row">
+            {{> ContactoInput
+            class="col-12 col-m-6"
+            for_name="txtNumero"
+            nombre_completo="Número de Teléfono"
+            name="txtNumero"
+            type="text"
+            id="txtNumero"
+            placeholder="Escribe tu número de teléfono"
+            }}
+
+            {{> ContactoInput
+            class="col-12 col-m-6"
+            for_name="txtCiudad"
+            nombre_completo="Ciudad"
+            name="txtCiudad"
+            type="text"
+            id="txtCiudad"
+            placeholder="Escribe tu ciudad"
+            }}
+        </div>
+
+        <div class="row">
+                {{> ContactoInput
+                class="col-12"
+                for_name="txtDireccion"
+                nombre_completo="Dirección Actual"
+                name="txtDireccion"
+                type="text"
+                id="txtDireccion"
+                placeholder="Escribe tu dirección actual"
+                }}
+        </div>
+        <div class="row">
+            <div class="col-12 col-m-6">
+                <label for="cmbEstado">Departamento</label>
+                <select name="cmbEstado" id="cmbEstado">
+                    <option value="at">Atlántida</option>
+                    <option value="ch">Choluteca</option>
+                    <option value="cl">Colón</option>
+                    <option value="cm">Comayagua</option>
+                    <option value="cp">Copán</option>
+                    <option value="cr">Cortés</option>
+                    <option value="ep">El Paraíso</option>
+                    <option value="fm" selected>Francisco Morazán</option>
+                    <option value="gr">Gracias a Dios</option>
+                    <option value="in">Intibucá</option>
+                    <option value="ib">Islas de la Bahía</option>
+                    <option value="lp">La Paz</option>
+                    <option value="lm">Lempira</option>
+                    <option value="oc">Ocotepeque</option>
+                    <option value="ol">Olancho</option>
+                    <option value="sb">Santa Bárbara</option>
+                    <option value="va">Valle</option>
+                    <option value="yo">Yoro</option>
+                </select>
+            </div>
+                {{> ContactoInput
+                class="col-12 col-m-6"
+                for_name="txtCodigo"
+                nombre_completo="Código Postal"
+                name="txtCodigo"
+                type="text"
+                id="txtCodigo"
+                placeholder="Escribe tu código postal"
+                }}
+        </div>
+        <div class="row">
+            <div class="col-12">
+                <fieldset>
+                    <legend>¿Cómo prefiere que le contactemos?</legend>
+                    <label>
+                        <input type="radio" name="rdbPreferencia" value="whatsapp" checked />
+                        WhatsApp / Llamada
+                    </label>
+                    &nbsp;&nbsp;
+                    <label>
+                        <input type="radio" name="rdbPreferencia" value="correo" />
+                        Correo Electrónico
+                    </label>
+                </fieldset>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-12">
+                <label for="txtRazon">Mensaje o Comentario</label>
+                <textarea id="txtRazon" name="txtRazon" placeholder="Escriba su mensaje" required></textarea>
+            </div>
+        </div>
+        <div class="cta_content">
+            <button type="submit" name="btnEnviar" class="primary">Enviar</button>
+        </div>
+    </form>
+</section>
