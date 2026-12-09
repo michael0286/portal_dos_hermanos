@@ -11,8 +11,23 @@ const data = {
             texto: "Catálogo"
         },
         {
+            url: "./categoria.html",
+            texto: "Categorías"
+        },
+        {
+            url: "./Sucursales.html",
+            texto: "Sucursales"
+        },
+        {
             url: "./acerca_nosotros.html",
-            texto: "Acerca deNosotros"
+            texto: "Acerca de Nosotros"
+        }
+    ],
+
+    sub_navegacion: [
+        {
+            url: "./PreguntasFrecuentes.html",
+            texto: "Preguntas Frecuentes"
         },
         {
             url: "./Contacto.html",
@@ -23,8 +38,6 @@ const data = {
             texto: "Cotización"
         }
     ],
-
-    sub_navegacion: [],
 
     footer_derechos: "© 2026 Comercial Los 2 Hermanos. Todos los derechos reservados.",
 
