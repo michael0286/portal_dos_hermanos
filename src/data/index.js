@@ -1,4 +1,5 @@
 import dataPage from './pages/data.js';
+import inicioPage from './pages/inicio.js';
 import catalogoPage from './pages/catalogo.js';
 import acercaNosotrosPage from './pages/acerca_nosotros.js';
 import categoriasPage from './pages/categorias.js';
@@ -10,6 +11,11 @@ const getPageContext = (pagePath) => {
     let pageData = {};
 
     switch (pagePath) {
+        case '/':
+        case '/index.html':
+            pageData = inicioPage;
+            break;
+
         case '/catalogo.html':
             pageData = catalogoPage;
             break;
