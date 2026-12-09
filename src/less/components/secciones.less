@@ -1,0 +1,21 @@
+@section-a: @bg-dark;
+@section-b: #132541;
+
+main:has(> section + section) > section:not(.contacto) {
+    position: relative;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    clip-path: inset(0 -100vmax);
+    &:nth-of-type(odd) {
+        background-color: @section-a !important;
+        box-shadow: 0 0 0 100vmax @section-a;
+    }
+    &:nth-of-type(even) {
+        background-color: @section-b !important;
+        box-shadow: 0 0 0 100vmax @section-b;
+    }
+    & + section {
+        border-top: 3px solid @accent-red;
+        border-image: linear-gradient(@accent-red, @accent-red) 1 / 3px 0 0 0 / 0 100vmax;
+    }
+}

@@ -38,10 +38,18 @@
         background-color: @image-background;
     }
 }
-.product-large img {
-    width: 100%;
-    height: 400px;
-    object-fit: cover;
+.product-large {
+    img {
+        width: 100%;
+        height: auto;
+        min-height: 400px;
+        flex: 1 1 auto;
+        object-fit: cover;
+        object-position: center;
+    }
+    .card-body {
+        flex: 0 0 auto;
+    }
 }
 .product-small img {
     width: 100%;
