@@ -11,18 +11,18 @@
     align-items: center;
     justify-content: space-between;
     flex-wrap: wrap;
-    padding: 0.6rem 2rem;
+    padding: 0.35rem 1.5rem;
 }
 .navbar {
     width: 100%;
-    max-width: 1180px;
+    max-width: 1320px;
     margin: 0 auto;
-    padding: 0.6rem 0;
+    padding: 0.25rem 0;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 0.8rem 1rem;
+    flex-wrap: nowrap;
+    gap: 0.5rem;
 }
 .logo {
     display: flex;
@@ -36,7 +36,7 @@
         text-decoration: none;
     }
     img {
-        height: 64px;
+        height: 46px;
         width: auto;
         display: block;
     }
@@ -45,24 +45,23 @@
 .sub-nav {
     list-style: none;
     display: flex;
-    flex-wrap: wrap;
-    gap: 0.6rem;
+    flex-wrap: nowrap;
+    gap: 0.4rem;
 }
 .nav-links {
     justify-content: flex-end;
     flex: 1;
 }
 .sub-nav {
-    width: 100%;
     justify-content: flex-end;
 }
 .nav-links a,
 .sub-nav a {
     display: inline-block;
-    padding: 0.4rem 1rem;
+    padding: 0.3rem 0.75rem;
     border: 1.5px solid @accent-red;
     border-radius: 999px;
-    font-size: 0.85rem;
+    font-size: 0.78rem;
     font-weight: 600;
     color: @white;
     text-decoration: none;
@@ -78,11 +77,7 @@
         color: @white;
     }
 }
-.sub-nav a {
-    font-size: 0.8rem;
-    padding: 0.3rem 0.9rem;
-    border-color: fade(@accent-red, 70%);
-}
+
 .hmb-button {
     display: none;
     flex-direction: column;
@@ -94,23 +89,16 @@
         background-color: @white;
     }
 }
-@media (min-width: 769px) and (max-width: 1180px) {
-    .navbar {
-        justify-content: center;
-    }
-    .nav-links,
-    .sub-nav {
-        justify-content: center;
-    }
-}
-@media (max-width: 768px) {
+@media (max-width: 1150px) {
     .header {
-        padding: 0.8rem 1.2rem;
+        padding: 0.5rem 1.2rem;
     }
     .navbar {
         display: none;
         flex-direction: column;
         align-items: center;
+        flex-wrap: wrap;
+        padding: 0.5rem 0;
         &.hidden {
             display: flex;
         }
@@ -121,6 +109,11 @@
         align-items: center;
         width: 100%;
         gap: 0.6rem;
+    }
+    .nav-links a,
+    .sub-nav a {
+        font-size: 0.85rem;
+        padding: 0.4rem 1rem;
     }
     .hmb-button {
         display: flex;

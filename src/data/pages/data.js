@@ -51,7 +51,7 @@ const data = {
 
     footer_contacto: [
         { url: "tel:+50495054111", texto: "+504 9505-4111" },
-        { url: "https://wa.me/50495054111", texto: "WhatsApp" },
+        { url: "https://wa.me/50497369617", texto: "WhatsApp" },
         { url: "mailto:comercial2hnos@gmail.com", texto: "comercial2hnos@gmail.com" }
     ],
 
@@ -61,7 +61,7 @@ const data = {
         "Domingos: Cerrado"
     ],
 
-    whatsapp_url: "https://wa.me/50495054111",
+    whatsapp_url: "https://wa.me/50497369617",
 
     footer_derechos: "© 2026 Comercial Los 2 Hermanos. Todos los derechos reservados.",
 
