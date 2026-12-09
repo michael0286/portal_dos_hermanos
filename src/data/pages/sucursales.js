@@ -66,7 +66,7 @@ export const sucursalesData = {
             {
                 titulo: "WhatsApp",
                 texto: "Escríbenos por WhatsApp",
-                href: "https://wa.me/50495054111",
+                href: "https://wa.me/50497369617",
                 externo: true
             },
             {
