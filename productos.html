@@ -10,6 +10,8 @@
 </head>
 
 <body>
+    {{>Header}}
+
     <main>
         {{#each productos}}
             {{> ProductoDetalle}}
@@ -21,7 +23,10 @@
         </section>
     </main>
 
-  <script type="module" src="./src/js/product-detail.js"></script>
+    {{>Footer}}
+
+    <script src="./js/main.js" defer></script>
+    <script type="module" src="./src/js/product-detail.js"></script>
 </body>
 
 </html>
