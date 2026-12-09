@@ -88,7 +88,7 @@ export const preguntasData = {
         titulo: "¿Tienes más preguntas?",
         descripcion: "Nuestro equipo de atención al cliente está disponible para ayudarte.",
         textoEnlace: "Contáctanos",
-        url: "Contactenos.html"
+        url: "Contacto.html"
     }
 };
 
