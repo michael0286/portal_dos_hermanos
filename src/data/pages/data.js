@@ -39,6 +39,30 @@ const data = {
         }
     ],
 
+    footer_frase: "Muebles fabricados con calidad para cada espacio de tu hogar.",
+
+    footer_enlaces: [
+        { url: "./catalogo.html", texto: "Catálogo" },
+        { url: "./categoria.html", texto: "Categorías" },
+        { url: "./Sucursales.html", texto: "Sucursales" },
+        { url: "./PreguntasFrecuentes.html", texto: "Preguntas Frecuentes" },
+        { url: "./cotizacion.html", texto: "Cotización" }
+    ],
+
+    footer_contacto: [
+        { url: "tel:+50495054111", texto: "+504 9505-4111" },
+        { url: "https://wa.me/50495054111", texto: "WhatsApp" },
+        { url: "mailto:comercial2hnos@gmail.com", texto: "comercial2hnos@gmail.com" }
+    ],
+
+    footer_horario: [
+        "Lunes a viernes: 8:00 a.m. – 6:00 p.m.",
+        "Sábados: 8:00 a.m. – 4:00 p.m.",
+        "Domingos: Cerrado"
+    ],
+
+    whatsapp_url: "https://wa.me/50495054111",
+
     footer_derechos: "© 2026 Comercial Los 2 Hermanos. Todos los derechos reservados.",
 
     footer_direccion: "Sucursal Juticalpa, Olancho, barrio el Castaño, cerca de la terminal de buses, enfrente de la Gasolinera Texaco.",

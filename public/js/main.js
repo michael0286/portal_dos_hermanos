@@ -10,3 +10,16 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 });
+
+document.addEventListener("DOMContentLoaded", () => {
+    let paginaActual = window.location.pathname.split("/").pop() || "index.html";
+    let enlaces = document.querySelectorAll(".nav-links a, .sub-nav a");
+
+    enlaces.forEach((enlace) => {
+        let destino = enlace.getAttribute("href").replace("./", "");
+        if (destino.toLowerCase() === paginaActual.toLowerCase()) {
+            enlace.classList.add("activo");
+            enlace.setAttribute("aria-current", "page");
+        }
+    });
+});
